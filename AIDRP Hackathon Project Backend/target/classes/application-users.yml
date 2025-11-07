@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: users
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Users
+    username: postgres
+    password: 123456
+server:
+  port: 8085
+  servlet:
+    context-path: /users
+
+

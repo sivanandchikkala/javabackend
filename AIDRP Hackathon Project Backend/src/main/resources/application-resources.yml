@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: resources
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Resources
+    username: postgres
+    password: 123456
+server:
+  port: 8082
+  servlet:
+    context-path: /resources
+
+
